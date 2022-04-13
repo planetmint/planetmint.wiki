@@ -30,7 +30,7 @@ BigchainDB can store data of any kind, but it’s designed to be particularly go
 We used the word “owners” somewhat loosely above. A more accurate word might be fulfillers, signers, controllers, or transfer-enablers. See the section titled **A Note about Owners** in the relevant [BigchainDB Transactions Spec](https://github.com/bigchaindb/BEPs/tree/master/tx-specs/).
 {% endhint %}
 
-#### # Production-Ready?
+#### Production-Ready?
 
 Depending on your use case, BigchainDB may or may not be production-ready. You should ask your service provider. If you want to go live (into production) with BigchainDB, please consult with your service provider.
 
