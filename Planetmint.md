@@ -1,4 +1,4 @@
-# About BigchainDB
+# About Planetmint
 
 ### Basic Facts
 
